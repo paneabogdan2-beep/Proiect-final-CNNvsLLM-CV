@@ -1,4 +1,3 @@
-# Proiect-final-CNNvsLLM-CV
 # CNNvsGemini — Comparație ResNet50 (Fine-Tuning) vs. Gemini pe Benchmark de 15 Clase de Animale
 
 Acest proiect explorează și compară performanța unui model convoluțional antrenat prin *fine-tuning* (`ResNet50`) cu un model multimodal de ultimă generație (`Gemini`, implicit `gemini-3.5-flash-lite`) pe un benchmark de clasificare a imaginilor cu **15 clase de animale sălbatice**, incluzând atât evaluarea comparativă, cât și un **demo interactiv autonom** în Google Colab / Jupyter.
